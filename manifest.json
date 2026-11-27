@@ -2,6 +2,7 @@
   "id": "/APP-Finanztool/",
   "name": "Finanztool",
   "short_name": "Finanztool",
+  "description": "Finanztool Dashboard",
   "start_url": "/APP-Finanztool/index.html",
   "scope": "/APP-Finanztool/",
   "display": "standalone",
