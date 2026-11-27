@@ -1,25 +1,25 @@
 {
-  "id": "/Finanztool/",
-  "name": "Mein Finanztool Dashboard",
+  "id": "/APP-Finanztool/",
+  "name": "Finanztool",
   "short_name": "Finanztool",
-  "start_url": "/Finanztool/index.html",
-  "scope": "/Finanztool/",
+  "start_url": "/APP-Finanztool/index.html",
+  "scope": "/APP-Finanztool/",
   "display": "standalone",
   "background_color": "#121212",
   "theme_color": "#121212",
-  "shortcuts": [
+  "orientation": "portrait",
+  "icons": [
     {
-      "name": "Neue Buchung",
-      "short_name": "Buchung",
-      "description": "Öffnet direkt die Eingabemaske",
-      "url": "/Finanztool/index.html?view=new",
-      "icons": [
-        {
-          "src": "https://placehold.co/192x192/121212/ffffff.png?text=+",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%23121212'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='bold' font-size='220'%3EFT%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' fill='%23121212'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='bold' font-size='200'%3EFT%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
     }
   ]
 }
